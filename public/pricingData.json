@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "title": "Beginner",
+    "price": "$25/month",
+    "info": "Best for newcomers who want to start their fitness journey.",
+    "features": [
+      "Gym Access (6 AM - 10 PM)",
+      "Cardio & Strength Equipment",
+      "Locker Room Access",
+      "1 Free Fitness Assessment",
+      "Access to Fitness App (Basic)"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Standard",
+    "price": "$50/month",
+    "info": "Perfect for regular members who enjoy group workouts.",
+    "features": [
+      "24/7 Gym Access",
+      "Unlimited Group Classes (Yoga, Zumba, HIIT)",
+      "Cardio & Strength Equipment",
+      "Locker Room + Showers",
+      "2 Guest Passes / Month",
+      "1 Monthly Diet Consultation",
+      "Access to Fitness App (Standard)"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Premium",
+    "price": "$90/month",
+    "info": "For serious fitness enthusiasts who want extra support.",
+    "features": [
+      "All Standard Benefits",
+      "4 Personal Training Sessions / Month",
+      "Sauna & Recovery Zone",
+      "Swimming Pool Access",
+      "Advanced Fitness Tracking App",
+      "Monthly Nutrition Plan",
+      "Priority Locker Access",
+      "3 Guest Passes / Month"
+    ]
+  }
+]
